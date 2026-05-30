@@ -1,0 +1,2 @@
+This folder contains the main images and mock-ups for WashEase.
+The primary operational hero asset is stored in the sibling folder under `/src/assets/images`.

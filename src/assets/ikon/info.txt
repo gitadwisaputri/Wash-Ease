@@ -1,0 +1,2 @@
+This directory holds svg or vector assets for WashEase icons.
+The primary icons in the UI are dynamically imported from 'lucide-react' following framework speed guidelines.

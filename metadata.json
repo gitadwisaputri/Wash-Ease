@@ -1,0 +1,6 @@
+{
+  "name": "WashEase",
+  "description": "A premium SaaS laundry service platform website linking customers with automated real-time tracking, pickup/delivery scheduling, and partner dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
